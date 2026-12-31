@@ -1,0 +1,402 @@
+{
+  "title": {
+    "es": "Escanear papeles",
+    "en": "Scan papers"
+  },
+  "close": {
+    "es": "Cerrar",
+    "en": "Close"
+  },
+  "ok": {
+    "es": "Entendido",
+    "en": "Got it"
+  },
+  "stage.touch": {
+    "es": "Escanea tus papeles en un PDF",
+    "en": "Scan your papers into a PDF"
+  },
+  "stage.mouse": {
+    "es": "Suelta aquí tus fotos o PDF",
+    "en": "Drop your photos or PDFs here"
+  },
+  "stage.private": {
+    "es": "Todo pasa en tu dispositivo. No se sube nada.",
+    "en": "It all happens on your device. Nothing is uploaded."
+  },
+  "scan": {
+    "es": "Abrir la cámara",
+    "en": "Open the camera"
+  },
+  "open": {
+    "es": "Elegir fotos o PDF",
+    "en": "Choose photos or PDFs"
+  },
+  "resume": {
+    "es": "Seguir con {name}",
+    "en": "Continue with {name}"
+  },
+  "count.one": {
+    "es": "1 página",
+    "en": "1 page"
+  },
+  "count": {
+    "es": "{n} páginas",
+    "en": "{n} pages"
+  },
+  "forget": {
+    "es": "Borrar",
+    "en": "Delete"
+  },
+  "name.default": {
+    "es": "Mis papeles",
+    "en": "My papers"
+  },
+  "working": {
+    "es": "Preparando {n} de {all}",
+    "en": "Preparing {n} of {all}"
+  },
+  "back": {
+    "es": "Volver al inicio",
+    "en": "Back to the start"
+  },
+  "undo": {
+    "es": "Deshacer",
+    "en": "Undo"
+  },
+  "redo": {
+    "es": "Rehacer",
+    "en": "Redo"
+  },
+  "look": {
+    "es": "Aspecto de las páginas",
+    "en": "How the pages look"
+  },
+  "look.color": {
+    "es": "Color",
+    "en": "Color"
+  },
+  "look.gray": {
+    "es": "Gris",
+    "en": "Gray"
+  },
+  "look.bw": {
+    "es": "B y N",
+    "en": "B&W"
+  },
+  "look.photo": {
+    "es": "Foto",
+    "en": "Photo"
+  },
+  "look.bw.long": {
+    "es": "Blanco y negro",
+    "en": "Black and white"
+  },
+  "look.photo.long": {
+    "es": "La foto, sin limpiar",
+    "en": "The photo as taken"
+  },
+  "page": {
+    "es": "Página {n} de {all}",
+    "en": "Page {n} of {all}"
+  },
+  "page.ask": {
+    "es": "Página {n} de {all}, revisa sus esquinas",
+    "en": "Page {n} of {all}, check its corners"
+  },
+  "ask.one": {
+    "es": "Revisa las esquinas de 1 página",
+    "en": "Check the corners of 1 page"
+  },
+  "ask.many": {
+    "es": "Revisa las esquinas de {n} páginas",
+    "en": "Check the corners of {n} pages"
+  },
+  "add.camera": {
+    "es": "Escanear otra página",
+    "en": "Scan another page"
+  },
+  "add.files": {
+    "es": "Añadir fotos o PDF",
+    "en": "Add photos or PDFs"
+  },
+  "choose": {
+    "es": "Elegir páginas",
+    "en": "Select pages"
+  },
+  "chosen": {
+    "es": "{n} elegidas",
+    "en": "{n} selected"
+  },
+  "chosen.one": {
+    "es": "1 elegida",
+    "en": "1 selected"
+  },
+  "choose.none": {
+    "es": "Toca las páginas que quieras",
+    "en": "Tap the pages you want"
+  },
+  "choose.all": {
+    "es": "Elegir todas",
+    "en": "Select all"
+  },
+  "choose.end": {
+    "es": "Dejar de elegir",
+    "en": "Stop selecting"
+  },
+  "only": {
+    "es": "Guardar solo estas",
+    "en": "Save only these"
+  },
+  "turn": {
+    "es": "Girar",
+    "en": "Rotate"
+  },
+  "remove": {
+    "es": "Borrar página",
+    "en": "Delete page"
+  },
+  "removed.one": {
+    "es": "1 página borrada",
+    "en": "1 page deleted"
+  },
+  "removed": {
+    "es": "{n} páginas borradas",
+    "en": "{n} pages deleted"
+  },
+  "crop": {
+    "es": "Ajustar las esquinas",
+    "en": "Adjust the corners"
+  },
+  "earlier": {
+    "es": "Mover antes",
+    "en": "Move earlier"
+  },
+  "later": {
+    "es": "Mover después",
+    "en": "Move later"
+  },
+  "retake": {
+    "es": "Repetir la foto",
+    "en": "Retake the photo"
+  },
+  "prev": {
+    "es": "Página anterior",
+    "en": "Previous page"
+  },
+  "next": {
+    "es": "Página siguiente",
+    "en": "Next page"
+  },
+  "page.close": {
+    "es": "Volver a las páginas",
+    "en": "Back to the pages"
+  },
+  "moved": {
+    "es": "Ahora es la página {n} de {all}",
+    "en": "Now page {n} of {all}"
+  },
+  "drag": {
+    "es": "Mantén presionada una página para moverla",
+    "en": "Hold a page to move it"
+  },
+  "drag.mouse": {
+    "es": "Arrastra una página para moverla",
+    "en": "Drag a page to move it"
+  },
+  "sheet.title": {
+    "es": "Ajusta las esquinas",
+    "en": "Adjust the corners"
+  },
+  "sheet.corner": {
+    "es": "Esquina {n} de 4",
+    "en": "Corner {n} of 4"
+  },
+  "sheet.what": {
+    "es": "Lleva cada punto a una esquina del papel.",
+    "en": "Drag each dot to a corner of the paper."
+  },
+  "sheet.whole": {
+    "es": "Usar toda la foto",
+    "en": "Use the whole photo"
+  },
+  "sheet.found": {
+    "es": "Buscar las esquinas otra vez",
+    "en": "Find the corners again"
+  },
+  "sheet.use": {
+    "es": "Usar",
+    "en": "Use"
+  },
+  "sheet.next": {
+    "es": "Siguiente",
+    "en": "Next"
+  },
+  "camera": {
+    "es": "Cámara",
+    "en": "Camera"
+  },
+  "camera.shot": {
+    "es": "Tomar foto",
+    "en": "Take photo"
+  },
+  "camera.done": {
+    "es": "Listo",
+    "en": "Done"
+  },
+  "camera.light": {
+    "es": "Luz",
+    "en": "Light"
+  },
+  "camera.look": {
+    "es": "Pon la hoja completa en la pantalla",
+    "en": "Fit the whole page on the screen"
+  },
+  "camera.found": {
+    "es": "Hoja encontrada",
+    "en": "Page found"
+  },
+  "camera.no": {
+    "es": "Usa la cámara de tu teléfono",
+    "en": "Use your phone's camera"
+  },
+  "camera.no.what": {
+    "es": "Aquí no pudimos abrir la cámara. Toma la foto con la de tu teléfono y vuelve sola.",
+    "en": "We couldn't open the camera here. Take the photo with your phone's own camera and it comes right back."
+  },
+  "save": {
+    "es": "Guardar",
+    "en": "Save"
+  },
+  "save.title": {
+    "es": "Tu PDF está listo",
+    "en": "Your PDF is ready"
+  },
+  "save.making": {
+    "es": "Preparando tu PDF",
+    "en": "Preparing your PDF"
+  },
+  "file.name": {
+    "es": "Nombre del archivo",
+    "en": "File name"
+  },
+  "file.pages": {
+    "es": "-páginas",
+    "en": "-pages"
+  },
+  "sheet.size": {
+    "es": "Tamaño de la hoja",
+    "en": "Page size"
+  },
+  "size.auto": {
+    "es": "Automático",
+    "en": "Automatic"
+  },
+  "size.letter": {
+    "es": "Carta",
+    "en": "Letter"
+  },
+  "size.a4": {
+    "es": "A4",
+    "en": "A4"
+  },
+  "size.legal": {
+    "es": "Oficio (legal)",
+    "en": "Legal"
+  },
+  "limit": {
+    "es": "Peso máximo",
+    "en": "Maximum file size"
+  },
+  "limit.none": {
+    "es": "Sin límite",
+    "en": "No limit"
+  },
+  "limit.over": {
+    "es": "Con tan poco espacio no cabe. Lo más ligero que sale es {weight}.",
+    "en": "That limit is too small. The smallest it gets is {weight}."
+  },
+  "share": {
+    "es": "Compartir",
+    "en": "Share"
+  },
+  "saved": {
+    "es": "Guardado",
+    "en": "Saved"
+  },
+  "privacy": {
+    "es": "Tus papeles se quedan aquí",
+    "en": "Your papers stay here"
+  },
+  "privacy.site": {
+    "es": "Tus fotos y PDF se abren y se cambian en la memoria de tu dispositivo.",
+    "en": "Your photos and PDFs are opened and changed in your device's memory."
+  },
+  "privacy.kept": {
+    "es": "Lo que dejas a medias te espera en este navegador hasta 30 días, tres documentos como mucho. Se borra cuando guardas el PDF y cierras.",
+    "en": "What you leave unfinished waits in this browser for up to 30 days, three documents at most. It's deleted once you save the PDF and close it."
+  },
+  "password": {
+    "es": "Este archivo tiene contraseña",
+    "en": "This file has a password"
+  },
+  "password.of": {
+    "es": "Contraseña de {name}",
+    "en": "Password for {name}"
+  },
+  "password.go": {
+    "es": "Abrir",
+    "en": "Open"
+  },
+  "leave": {
+    "es": "¿Cerrar sin guardar?",
+    "en": "Close without saving?"
+  },
+  "leave.what": {
+    "es": "Un PDF con contraseña no se queda en el navegador. Se perderá lo que hiciste.",
+    "en": "A PDF with a password isn't kept in the browser. What you did will be lost."
+  },
+  "leave.room": {
+    "es": "Este navegador no pudo guardar lo que hiciste. Se perderá.",
+    "en": "This browser couldn't keep what you did. It will be lost."
+  },
+  "leave.no": {
+    "es": "Seguir aquí",
+    "en": "Stay here"
+  },
+  "leave.yes": {
+    "es": "Cerrar",
+    "en": "Close"
+  },
+  "error.DAMAGED": {
+    "es": "No pudimos leer este archivo. Puede estar dañado.",
+    "en": "We couldn't read this file. It may be damaged."
+  },
+  "error.NOT_PDF": {
+    "es": "Este archivo no es una foto ni un PDF.",
+    "en": "This file isn't a photo or a PDF."
+  },
+  "error.EMPTY": {
+    "es": "Este archivo está vacío.",
+    "en": "This file is empty."
+  },
+  "error.BAD_PASSWORD": {
+    "es": "Esa contraseña no lo abre.",
+    "en": "That password doesn't open it."
+  },
+  "error.PASSWORD": {
+    "es": "Este PDF tiene contraseña.",
+    "en": "This PDF has a password."
+  },
+  "error.LOCKED_BY_AUTHOR": {
+    "es": "Quien hizo este PDF no permite cambiarlo.",
+    "en": "Whoever made this PDF doesn't allow changes."
+  },
+  "error.NET": {
+    "es": "No pudimos cargar una parte de la herramienta. Revisa tu conexión y prueba otra vez.",
+    "en": "Part of the tool didn't load. Check your connection and try again."
+  },
+  "error.NO_ROOM": {
+    "es": "No se pudo guardar en este dispositivo. Puede que falte espacio.",
+    "en": "Couldn't save on this device. There may not be enough space."
+  }
+}
